@@ -538,4 +538,4 @@ correspond.
 ================
 3.1      Diagramme de classes <a id="_Toc390771882"></a>
 ===============================
-![](DAT-%20printercounters_fichiers/image005.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/DAT-%20printercounters_fichiers/image005.jpg)
