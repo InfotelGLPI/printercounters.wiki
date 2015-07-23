@@ -4,8 +4,6 @@ Document d’installation
 Plugin printercounters
  -----------------------
 
-**Rennes, le 25/09/2014**
-
  
 Table des matières
 --------------------
@@ -75,7 +73,7 @@ L’installation sur GLPI se fait en copiant ce dossier dans le répertoire
 Il faut ensuite se connecter sur l’interface de GLPI et aller dans
 l’interface des plugins « configuration \> Plugins ».
 
-![](document%20d'installation%20-%20printercounters_fichiers/image003.jpg)
+![](https://github.com/InfotelGLPI/printercounters/wiki/document d'installation - printercounters_fichiers\image003.jpg)
 
 Ensuite appuyer sur le bouton « Installer » près du nom du plugin, puis
 « activer ».
@@ -88,7 +86,7 @@ dans le menu « Plugins ».
 Dans l’interface des plugins « Configuration \> Plugins », appuyer sur
 le bouton « Désinstaller ».
 
-![](document%20d'installation%20-%20printercounters_fichiers/image004.jpg)
+![](https://github.com/InfotelGLPI/printercounters/wiki/document d'installation - printercounters_fichiers\image004.jpg)
 
 Cela a pour effet de supprimer toutes les données du plugin et de le
 désactiver.
