@@ -5,8 +5,6 @@ Notice d’utilisation
 
 Plugin printercounters
 -----------------------
-
-**Rennes, le 25/09/2014**
  
 
 Table des matières
@@ -146,7 +144,7 @@ configuré sur le serveur au préalable.
 Le menu principal du plugin regroupe toutes les fonctionnalités
 disponibles pour le suivi des compteurs et le suivi du budget.
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image003.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image003.jpg)
 
 2.1      Le suivi des compteurs <a id="_Toc391651113"></a>
 --------------------------------------
@@ -205,7 +203,7 @@ pour pouvoir interroger les imprimantes
 Pour cela cliquer sur « Authentification SNMP » dans le menu du plugin,
 puis sur le symbole « + ».
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image004.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image004.jpg)
 
 **Note :** la version SNMP V3 ne fonctionne qu’avec une version de
 NET-SNMP installée avec OpenSSL.
@@ -224,7 +222,7 @@ La seconde étape consiste à créer les types de compteurs qui pourront
 cela cliquer sur « Types de compteur » dans le menu du plugin, puis sur
 le symbole « + ».
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image005.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image005.jpg)
 
 
 3.3      Modèles de relevé <a id="_Toc391651118"></a>
@@ -247,14 +245,14 @@ Le modèle de relevé est divisé en 3 onglets :
 
 3.3.1     Formulaire principal <a id="_Toc391651119"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image006.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image006.jpg)
 
 Le formulaire principal permet d’activer ou non les tests de conformité
 matériels (MAC, sysdescr, numéro de série).
 
 3.3.2     Ajout des types de compteurs <a id="_Toc391651120"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image007.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image007.jpg)
 
 L’onglet « Type de compteur du modèle de relevé » permet d’ajouter les
 types de compteurs avec les OID correspondantes.
@@ -283,13 +281,13 @@ est lié à un modèle de facturation.
 
 3.3.3     Liaison des imprimantes <a id="_Toc391651121"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image008.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image008.jpg)
 
 Le deuxième onglet permet de lier le modèle de relevé aux imprimantes.
 
 3.3.4     Ajout des sysdescr <a id="_Toc391651122"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image009.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image009.jpg)
 
 Le troisième onglet permet  d’ajouter une liste de sysdescr qui servira
 aux tests de conformité sysdescr de l’imprimante.
@@ -351,7 +349,7 @@ il sera impossible d’interroger l’imprimante.
 
 3.4.1     Actions massives <a id="_Toc391651128"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image010.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image010.jpg)
 
 Cette configuration peut se faire en « actions massives ». Il est par
 exemple possible d’affecter massivement un modèle de relevé pour
@@ -359,7 +357,7 @@ plusieurs imprimantes.
 
 3.4.2     Onglet relevés <a id="_Toc391651129"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image011.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image011.jpg)
 
 Cette configuration peut aussi se faire via l’onglet « Relevés » de
 chaque imprimante.
@@ -390,7 +388,7 @@ Le modèle de facturation est divisé en 2 onglets :
 
 4.1.1     Formulaire principal <a id="_Toc391651132"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image012.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image012.jpg)
 
 Le formulaire du modèle de facturation se compose du modèle de relevé,
 d’une date d’application, du budget, du contrat et du fournisseur.
@@ -400,7 +398,7 @@ modèle de relevé.
 
 4.1.2     Ajout des types de compteur <a id="_Toc391651133"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image013.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image013.jpg)
 
 Le premier onglet permet d’ajouter les types de compteurs avec les coûts
 correspondants.
@@ -412,7 +410,7 @@ est changé, les types de compteurs et les données de coûts seront
 
 4.1.3     Liaison des imprimantes <a id="_Toc391651134"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image014.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image014.jpg)
 
 Le deuxième onglet permet de lier le modèle de facturation aux
 imprimantes.
@@ -420,7 +418,7 @@ imprimantes.
 Il est aussi possible de lier des modèles de facturation via l’onglet
 « Modèle de facturation » de l’imprimante.
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image015.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image015.jpg)
 
 La liaison avec une imprimante dépend du modèle de relevé. Si le modèle
 de relevé de l’imprimante ne correspond pas à celui du modèle de
@@ -448,19 +446,19 @@ Il y a 3 cas de figure :
 
 -   Le budget parent est dans la période du budget enfant :
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image016.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image016.jpg)
 
 -   Le budget enfant est dans la période du budget parent :
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image017.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image017.jpg)
 
 -   Intersection entre les périodes des budgets parent et enfant :
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image018.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image018.jpg)
 
 4.2.2     Formulaire <a id="_Toc391651137"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image019.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image019.jpg)
 
 Le formulaire du budget se compose du montant, et des dates de début et de fin. Pour ajouter un budget sur une entité, il faut d’abord se placer sur l’entité voulue.
 
@@ -469,7 +467,7 @@ parente.
 
 4.2.3     Liste des budgets <a id="_Toc391651138"></a>
 --------------------------------------
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image020.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image020.jpg)
 
 Cette liste est visible en cliquant sur « Budget » dans le menu du
 plugin.
@@ -490,7 +488,7 @@ automatique peut se dérouler convenablement.
 Les différents relevés de compteurs sont visibles dans l’onglet
 « Relevés » de chaque imprimante.
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image021.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image021.jpg)
 
 L’historique des relevés permet d’afficher les volumes, les coûts et le
 budget imputé pour chaque relevé de compteur.
@@ -526,7 +524,7 @@ plugin » dans le menu :
 ---------------------------------------------------------
 Pour visualiser la planification des relevés d’imprimantes, cliquer sur « Planification» dans le menu du plugin. La liste suivante apparait : 
  
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image022.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image022.jpg)
 
 Il est possible de filtrer les résultats par : 
 •	Etat (planifié, en cours, terminé)
@@ -540,7 +538,7 @@ Il est possible de filtrer les résultats par :
 Sur chaque imprimante des actions supplémentaires sont disponibles dans
 l’onglet « Relevés ».
 
-![](notice%20d'utilisation%20-%20printercounters_fichiers/image024.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/notice/image024.jpg)
 
 Ces actions sont aussi disponibles en « actions massives » dans la liste
 des imprimantes.
@@ -622,7 +620,7 @@ Ce formulaire se divise en 3 parties :
 - configurer la création de tickets pour les relevés en échec depuis un temps défini et en fonction du statut de l’élément.
 
 - configurer les champs des tickets créés : Catégorie du ticket, attribution au ticket du groupe technique et au responsable technique de l’imprimante, description du ticket
- 
+ 
 8.2	Liste des tickets crées <a id="_Toc391651155"></a>
 --------------------------------------
 Une tâche automatique se charge de trouver les imprimantes concernées et de créer les tickets liés.
@@ -632,7 +630,7 @@ La liste de ces tickets est disponible sous le formulaire de configuration. Les 
 --------------------------------------
 Les tickets sont créés avec les champs configurés au préalable. 
 Le demandeur du ticket est l’utilisateur de l’imprimante, le groupe attribué est le groupe technique de l’imprimante, l’utilisateur attribué est le responsable technique de l’imprimante.
- 
+ 
 9.	Rapports <a id="_Toc391651157"></a>
 --------------------------------------
 Des rapports sont disponibles avec le plugin « Plus de rapports » concernant : 
@@ -644,7 +642,7 @@ Des rapports sont disponibles avec le plugin « Plus de rapports » concernant :
 9.1	Coûts d’usage mensuel des imprimantes / enveloppe budgétaire <a id="_Toc391651158"></a>
 --------------------------------------
 Ce graphique montre la répartition du budget et des coûts de relevés par mois.
- 
+ 
 9.2	Evolution des volumes couleur/monochrome <a id="_Toc391651159"></a>
 --------------------------------------
 Ce graphique montre la répartition des volumes des pages couleur et monochrome par mois.
