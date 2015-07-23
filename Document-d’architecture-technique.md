@@ -6,9 +6,6 @@ Document d’architecture technique
 Plugin printercounters
 -----------------------
 
-**Rennes, le 25/09/2014**
-
-
 Table des matières
 -------------------
 
