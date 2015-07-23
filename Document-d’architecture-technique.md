@@ -89,10 +89,6 @@ Table des matières
 
 [2.3.3         Répartition des coûts sur les budgets parents](#_Toc390771880)
 
-[3.       Annexes](#_Toc390771881)
-
-[3.1         Diagramme de classes](#_Toc390771882)
-
 
 1.     Moteur d’interrogation <a id="_Toc390771841"></a>
 =============================
@@ -532,10 +528,3 @@ La méthode *setRecursiveBudget()*, permet de formater les données des
 manière récursive (selon l’arborescence des entités) et de répartir les
 montants des relevés sur les budgets des entités parentes si la période
 correspond.
-
-
-3.     Annexes <a id="_Toc390771881"></a>
-================
-3.1      Diagramme de classes <a id="_Toc390771882"></a>
-===============================
-![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/DAT-%20printercounters_fichiers/image005.jpg)
