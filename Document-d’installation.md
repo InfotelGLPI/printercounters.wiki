@@ -73,7 +73,7 @@ L’installation sur GLPI se fait en copiant ce dossier dans le répertoire
 Il faut ensuite se connecter sur l’interface de GLPI et aller dans
 l’interface des plugins « configuration \> Plugins ».
 
-![](https://github.com/InfotelGLPI/printercounters/wiki/install\image003.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/install/image003.jpg)
 
 Ensuite appuyer sur le bouton « Installer » près du nom du plugin, puis
 « activer ».
@@ -86,7 +86,7 @@ dans le menu « Plugins ».
 Dans l’interface des plugins « Configuration \> Plugins », appuyer sur
 le bouton « Désinstaller ».
 
-![](https://github.com/InfotelGLPI/printercounters/wiki/install\image004.jpg)
+![](https://raw.githubusercontent.com/wiki/InfotelGLPI/printercounters/install/image004.jpg)
 
 Cela a pour effet de supprimer toutes les données du plugin et de le
 désactiver.
