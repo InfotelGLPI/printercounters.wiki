@@ -55,9 +55,9 @@ Le CRON peut être configuré pour s’exécuter toutes les heures, par
 exemple :
 
 <codeph>
-*00 09-18 \* \* \* php
+00 09-18 * * * php
 /var/www/html/glpi/plugins/printercounters/scripts/run.php
-–sonprocess\_nbr=4 –itemtype=Printer*
+–sonprocess\_nbr=4 –itemtype=Printer
 </codeph>
 
 Ce CRON s’exécute toute les heures entre 9H et 18H.
