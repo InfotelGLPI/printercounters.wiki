@@ -43,7 +43,7 @@ installations sous Unix, et Net-SNMP version 5.4+ sous Windows.
 Pour que l’interrogation automatique fonctionne un CRON doit être
 configuré sur le serveur avec une commande ressemblant à celle-ci :
 
-<codeph>*php /var/www/html/glpi/plugins/printercounters/scripts/run.php - –sonprocess_nbr=4 - –itemtype=Printer*</codeph>
+<codeph>*php /var/www/html/glpi/plugins/printercounters/scripts/run.php -–sonprocess_nbr=4 -–itemtype=Printer*</codeph>
 
 Cette commande prend 2 arguments :
 
@@ -57,7 +57,7 @@ exemple :
 <codeph>
 00 09-18 * * * php
 /var/www/html/glpi/plugins/printercounters/scripts/run.php
-–sonprocess\_nbr=4 –itemtype=Printer
+-–sonprocess_nbr=4 –-itemtype=Printer
 </codeph>
 
 Ce CRON s’exécute toute les heures entre 9H et 18H.
